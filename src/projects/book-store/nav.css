@@ -1,0 +1,23 @@
+.navcss {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: sans-serif;
+    background-color: gray;
+    
+}
+.navcss a{
+    margin: 30px;
+    text-decoration: none;
+    font-style:oblique ;
+    color: rgb(241, 223, 223);
+}
+.ifeild {
+font-size: 25px;
+margin: 20px 0 0 38%;
+text-align: center;
+font-family: sans-serif;
+font-style: oblique;
+border-radius: 10px;
+}
