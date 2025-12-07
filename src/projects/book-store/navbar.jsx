@@ -4,7 +4,7 @@ export default function Nav() {
     
     return (
 
-    <div> 
+    <div className='ifeild'> 
         
         <nav className='navcss'>
 
@@ -13,7 +13,7 @@ export default function Nav() {
         <a href="">GIFT CARD</a>
         <a href="">SELL</a>
         </nav>
-        <input className='ifeild' type="text" placeholder='Search Here' />
+        <input  type="text" placeholder='Search Here' />
     </div>
     )
     

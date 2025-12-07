@@ -1,4 +1,5 @@
-import React, {useState} from 'react'
+import { useState } from "react";
+
 
 function Counter() {
     let [value, setValue]= useState(0);
